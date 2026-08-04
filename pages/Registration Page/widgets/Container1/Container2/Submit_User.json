@@ -1,0 +1,54 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 49,
+  "boxShadow": "none",
+  "buttonColor": "#f5bd8a",
+  "buttonVariant": "PRIMARY",
+  "disabledWhenInvalid": false,
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "isDefaultClickDisabled": true,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "jqibuk5xza",
+  "leftColumn": 21,
+  "minWidth": 120,
+  "mobileBottomRow": 23,
+  "mobileLeftColumn": 22,
+  "mobileRightColumn": 38,
+  "mobileTopRow": 19,
+  "needsErrorInfo": false,
+  "onClick": "{{RegisterUserQuery.run().then(() => {\n  showAlert('Successfully Registered', 'success');\n  navigateTo('Login Screen', {}, 'SAME_WINDOW');\n}).catch(() => {\n  showAlert('Something went Wrong!!! Either User is already Registered OR Values doesn\\'t meet Criteria', 'error');\n});}}",
+  "originalBottomRow": 26,
+  "originalTopRow": 22,
+  "parentColumnSpace": 5.229038238525391,
+  "parentId": "dcbyxr87pq",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": false,
+  "responsiveBehavior": "hug",
+  "rightColumn": 37,
+  "text": "Submit",
+  "topRow": 45,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "w1fvqvdnwn",
+  "widgetName": "Submit_User"
+}

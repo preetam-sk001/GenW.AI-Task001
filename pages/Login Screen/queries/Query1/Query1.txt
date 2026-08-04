@@ -1,0 +1,1 @@
+SELECT * FROM public."userspsk1" LIMIT 10;

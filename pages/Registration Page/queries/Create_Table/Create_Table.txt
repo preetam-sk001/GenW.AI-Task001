@@ -1,0 +1,12 @@
+-- 1. Enable the pgcrypto extension to allow automated UUID generation
+CREATE EXTENSION IF NOT EXISTS "pgcrypto";
+
+-- 2. Build or alter your public.userspsk schema layout
+CREATE TABLE public.userspsk1 (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(), -- Automatically creates a cryptographically secure unique identifier
+    first_name VARCHAR(50) NOT NULL,
+    last_name VARCHAR(50) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    password_hash TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

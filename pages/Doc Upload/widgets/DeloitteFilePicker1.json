@@ -1,0 +1,60 @@
+{
+  "allowedFileTypes": [
+    "*"
+  ],
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 22,
+  "boxShadow": "none",
+  "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "buttonText": "UPLOAD",
+  "dynamicBindingPathList": [
+    {
+      "key": "buttonColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicTriggerPathList": [],
+  "dynamicTyping": true,
+  "fileDataType": "Base64",
+  "files": [],
+  "fontStyle": "BOLD",
+  "iconAlign": "left",
+  "iconName": "upload",
+  "isCanvas": false,
+  "isDefaultClickDisabled": true,
+  "isDisabled": false,
+  "isLoading": false,
+  "isRequired": true,
+  "isVisible": true,
+  "key": "q5rvz0knb5",
+  "label": "Select file(s)",
+  "leftColumn": 5,
+  "maxDynamicHeight": 9000,
+  "maxFileSize": 5,
+  "maxNumFiles": "5",
+  "minDynamicHeight": 4,
+  "minWidth": 120,
+  "mobileBottomRow": 12,
+  "mobileLeftColumn": 22,
+  "mobileRightColumn": 38,
+  "mobileTopRow": 8,
+  "needsErrorInfo": false,
+  "originalBottomRow": 29,
+  "originalTopRow": 12,
+  "parentColumnSpace": 14.234375,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "hug",
+  "rightColumn": 38,
+  "selectedFiles": [],
+  "topRow": 12,
+  "type": "STANDARDFILEPICKER_WIDGET",
+  "version": 1,
+  "widgetId": "i1ozrr6ube",
+  "widgetName": "DeloitteFilePicker1"
+}

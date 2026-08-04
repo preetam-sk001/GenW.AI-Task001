@@ -1,0 +1,8 @@
+INSERT INTO public.userspsk1 (id, first_name, last_name, email, password_hash)
+VALUES (
+  gen_random_uuid(), 
+  '{{FirstName.value}}', 
+  '{{LastName.value}}', 
+  '{{Email.value}}', 
+  crypt('{{Password.value}}', gen_salt('bf'))
+);

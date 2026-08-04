@@ -1,0 +1,5 @@
+SELECT id, first_name, last_name, email 
+FROM public.userspsk1 
+WHERE email = {{this.params.email}} 
+  AND password_hash = crypt({{this.params.plain_password}}, password_hash)
+LIMIT 1;
