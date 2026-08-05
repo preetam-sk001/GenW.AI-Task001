@@ -4,5 +4,5 @@ VALUES (
   '{{FirstName.value}}', 
   '{{LastName.value}}', 
   '{{Email.value}}', 
-  crypt('{{Password.value}}', gen_salt('bf'))
+  crypt('{{PasswordInput.value}}', gen_salt('bf'))
 );

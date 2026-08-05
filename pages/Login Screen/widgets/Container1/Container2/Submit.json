@@ -29,7 +29,7 @@
   "mobileRightColumn": 38,
   "mobileTopRow": 19,
   "needsErrorInfo": false,
-  "onClick": "{{CheckUserLoginQuery.run().then(() => {\n  navigateTo('AI Assistant', {}, 'SAME_WINDOW');\n}).catch(() => {\n  showAlert('Either Password OR Username is INVALID!!!', 'error');\n});}}",
+  "onClick": "{{JSObject1.Button1onClick();}}",
   "originalBottomRow": 23,
   "originalTopRow": 19,
   "parentColumnSpace": 5.229038238525391,

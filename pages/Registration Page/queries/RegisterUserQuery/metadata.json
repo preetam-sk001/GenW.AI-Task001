@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "INSERT INTO public.userspsk1 (id, first_name, last_name, email, password_hash)\nVALUES (\n  gen_random_uuid(), \n  '{{FirstName.value}}', \n  '{{LastName.value}}', \n  '{{Email.value}}', \n  crypt('{{Password.value}}', gen_salt('bf'))\n);",
+      "body": "INSERT INTO public.userspsk1 (id, first_name, last_name, email, password_hash)\nVALUES (\n  gen_random_uuid(), \n  '{{FirstName.value}}', \n  '{{LastName.value}}', \n  '{{Email.value}}', \n  crypt('{{PasswordInput.value}}', gen_salt('bf'))\n);",
       "encodeParamsToggle": true,
       "isSharedConnection": false,
       "paginationType": "NONE",

@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT id, first_name, last_name, email \nFROM public.userspsk1 \nWHERE email = {{this.params.email}} \n  AND password_hash = crypt({{this.params.plain_password}}, password_hash)\nLIMIT 1;\n",
+      "body": "SELECT id, first_name, last_name, email \nFROM public.userspsk1 \nWHERE LOWER(email) = LOWER({{this.params.emailParam}}) \nAND password_hash = crypt({{this.params.passwordParam}}, password_hash) \nLIMIT 1;\n",
       "encodeParamsToggle": true,
       "isSharedConnection": false,
       "paginationType": "NONE",

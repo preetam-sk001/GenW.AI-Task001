@@ -4,7 +4,7 @@ export default {
         const fName = FirstName.text.trim();
         const lName = LastName.text.trim();
         const emailInput = Email.text.trim();
-        const pass = Password.text;
+        const pass = PasswordInput.text;
         const confirmPass = Confirm_Password.text; // Ensure your fifth widget ID matches this casing exactly
 
         // 2. CLIENT-SIDE FORMAT AND COMPLEXITY VALIDATION
@@ -46,7 +46,7 @@ export default {
             resetWidget("FirstName", true);
             resetWidget("LastName", true);
             resetWidget("Email", true);
-            resetWidget("Password", true);
+            resetWidget("PasswordInput", true);
             resetWidget("Confirm_Password", true);
 
         } catch (error) {

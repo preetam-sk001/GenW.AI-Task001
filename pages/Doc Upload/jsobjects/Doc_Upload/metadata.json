@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "6a59cec06e920c5c771b51e3_07f1c43c-516b-4d28-9279-eb712bd63d96",
+  "id": "Doc Upload_Doc_Upload",
+  "unpublishedCollection": {
+    "name": "Doc_Upload",
+    "pageId": "Doc Upload",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "value",
+        "value": "\"UploadToKnowledgeBase\""
+      },
+      {
+        "name": "parameters",
+        "value": "{\n  \"fileName\": \"{{DeloitteFilePicker_Widget.files[0].name}}\",\n  \"fileData\": \"{{DeloitteFilePicker_Widget.files[0].data}}\",\n  \"fileType\": \"{{DeloitteFilePicker_Widget.files[0].type}}\"\n}"
+      }
+    ]
+  }
+}
